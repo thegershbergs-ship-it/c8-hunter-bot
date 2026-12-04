@@ -3323,11 +3323,11 @@
    "failCount": 0
   },
   "usedcorvettesforsale": {
-   "failCount": 0,
+   "failCount": 1,
    "status": "OK",
    "lastSuccess": "2026-12-04T13:57:10.917Z",
    "lastError": "no listings found on index page (layout change?)",
-   "lastErrorAt": "2026-11-29T13:44:59.797Z"
+   "lastErrorAt": "2026-12-04T23:30:26.269Z"
   }
  },
  "usage": {
@@ -3497,7 +3497,7 @@
    "claude": 0,
    "gemini": 0,
    "emails": 0,
-   "pages": 2,
+   "pages": 4,
    "questions": 0,
    "telegramSent": 0,
    "nhtsa": 0
@@ -3619,24 +3619,11 @@
  "meta": {
   "created": "2026-11-16T20:43:02.457Z",
   "lastRun": {
-   "sweep": "2026-12-04T13:57:10.917Z",
-   "quick": "2026-12-04T16:52:51.466Z",
+   "sweep": "2026-12-04T23:30:26.270Z",
+   "quick": "2026-12-04T23:30:26.270Z",
    "digest": "2026-11-29T20:38:11.752Z"
   },
   "runLog": [
-   {
-    "mode": "sweep",
-    "start": "2026-11-21T16:22:45.849Z",
-    "emails": 0,
-    "newListings": 0,
-    "alerts": 0,
-    "evaluated": 0,
-    "ai": 0,
-    "end": "2026-11-21T16:22:49.359Z",
-    "errors": 0,
-    "claudeToday": 0,
-    "errorSamples": []
-   },
    {
     "mode": "quick",
     "start": "2026-11-21T17:21:31.393Z",
@@ -4400,6 +4387,19 @@
     "evaluated": 0,
     "ai": 0,
     "end": "2026-12-04T16:52:51.466Z",
+    "errors": 0,
+    "claudeToday": 0,
+    "errorSamples": []
+   },
+   {
+    "mode": "sweep",
+    "start": "2026-12-04T23:30:22.882Z",
+    "emails": 0,
+    "newListings": 0,
+    "alerts": 0,
+    "evaluated": 0,
+    "ai": 0,
+    "end": "2026-12-04T23:30:26.270Z",
     "errors": 0,
     "claudeToday": 0,
     "errorSamples": []
