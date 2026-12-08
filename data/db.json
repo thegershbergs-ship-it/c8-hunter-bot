@@ -3656,23 +3656,10 @@
   "created": "2026-11-16T20:43:02.457Z",
   "lastRun": {
    "sweep": "2026-12-08T15:54:28.346Z",
-   "quick": "2026-12-08T15:54:28.347Z",
+   "quick": "2026-12-08T16:32:29.156Z",
    "digest": "2026-12-06T20:38:22.165Z"
   },
   "runLog": [
-   {
-    "mode": "quick",
-    "start": "2026-11-25T02:15:36.547Z",
-    "emails": 0,
-    "newListings": 0,
-    "alerts": 0,
-    "evaluated": 0,
-    "ai": 0,
-    "end": "2026-11-25T02:15:36.586Z",
-    "errors": 0,
-    "claudeToday": 0,
-    "errorSamples": []
-   },
    {
     "mode": "quick",
     "start": "2026-11-25T12:36:04.845Z",
@@ -4436,6 +4423,19 @@
     "evaluated": 0,
     "ai": 0,
     "end": "2026-12-08T15:54:28.347Z",
+    "errors": 0,
+    "claudeToday": 0,
+    "errorSamples": []
+   },
+   {
+    "mode": "quick",
+    "start": "2026-12-08T16:32:29.133Z",
+    "emails": 0,
+    "newListings": 0,
+    "alerts": 0,
+    "evaluated": 0,
+    "ai": 0,
+    "end": "2026-12-08T16:32:29.156Z",
     "errors": 0,
     "claudeToday": 0,
     "errorSamples": []
