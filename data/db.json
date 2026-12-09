@@ -3977,6 +3977,15 @@
    "questions": 0,
    "telegramSent": 0,
    "nhtsa": 4
+  },
+  "2026-12-09": {
+   "claude": 0,
+   "gemini": 0,
+   "emails": 0,
+   "pages": 0,
+   "questions": 0,
+   "telegramSent": 0,
+   "nhtsa": 0
   }
  },
  "telegram": {
@@ -4126,23 +4135,10 @@
   "created": "2026-11-16T20:43:02.457Z",
   "lastRun": {
    "sweep": "2026-12-09T02:06:49.746Z",
-   "quick": "2026-12-09T02:29:07.607Z",
+   "quick": "2026-12-09T16:23:33.309Z",
    "digest": "2026-12-06T20:38:22.165Z"
   },
   "runLog": [
-   {
-    "mode": "quick",
-    "start": "2026-11-25T22:24:25.964Z",
-    "emails": 0,
-    "newListings": 0,
-    "alerts": 0,
-    "evaluated": 0,
-    "ai": 0,
-    "end": "2026-11-25T22:24:26.506Z",
-    "errors": 0,
-    "claudeToday": 0,
-    "errorSamples": []
-   },
    {
     "mode": "sweep",
     "start": "2026-11-26T00:39:10.873Z",
@@ -4906,6 +4902,19 @@
     "evaluated": 0,
     "ai": 0,
     "end": "2026-12-09T02:29:07.607Z",
+    "errors": 0,
+    "claudeToday": 0,
+    "errorSamples": []
+   },
+   {
+    "mode": "quick",
+    "start": "2026-12-09T16:23:33.274Z",
+    "emails": 0,
+    "newListings": 0,
+    "alerts": 0,
+    "evaluated": 0,
+    "ai": 0,
+    "end": "2026-12-09T16:23:33.309Z",
     "errors": 0,
     "claudeToday": 0,
     "errorSamples": []
